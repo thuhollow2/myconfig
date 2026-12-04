@@ -1,0 +1,191 @@
+proxies:
+  - {"name": "File Creation Time: Fri Dec  4 14:33:48 UTC 2026", "server": "255.255.255.255", "port": 10086, "type": "vmess", "alterId": 0, "cipher": "auto", "skip-cert-verify": true, "tls": false, "udp": true, "uuid": "00000000-0000-0000-0000-000000000000"}
+  - {"name": "🇦🇺AU-150.230.14.159-443", "server": "150.230.14.159", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇧🇩BD-203.76.123.6-1080", "server": "203.76.123.6", "port": 1080, "type": "socks5", "skip-cert-verify": true, "udp": true}
+  - {"name": "🇨🇦CA-3.99.110.253-443", "server": "3.99.110.253", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇨🇳CN-104.28.208.133-3476", "server": "8.6.112.168", "port": 3476, "type": "wireguard", "allowed-ips": ["0.0.0.0/0"], "ip": "172.16.0.2/32", "mtu": 1280, "private-key": "eBFgeC2uxmwRHyLFd6oXeS/pATNiXhp3yySEn5CGzn4=", "public-key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", "reserved": [49, 120, 235], "udp": true}
+  - {"name": "🇨🇳CN-104.28.208.136-4198", "server": "8.6.112.200", "port": 4198, "type": "wireguard", "allowed-ips": ["0.0.0.0/0"], "ip": "172.16.0.2/32", "ipv6": "2606:4700:110:8e4e:939b:b987:39aa:c46c/128", "mtu": 1280, "private-key": "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=", "public-key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", "reserved": [0, 0, 0], "udp": true}
+  - {"name": "🇨🇳CN-104.28.223.166-946", "server": "8.6.112.181", "port": 946, "type": "wireguard", "allowed-ips": ["0.0.0.0/0"], "ip": "172.16.0.2/32", "ipv6": "2606:4700:110:8af2:447b:a9b9:b420:ebff/128", "mtu": 1420, "private-key": "eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=", "public-key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", "udp": true}
+  - {"name": "🇨🇳CN-104.28.227.23-3854", "server": "8.6.112.134", "port": 3854, "type": "wireguard", "ip": "172.16.0.2/32", "ipv6": "2606:4700:110:8e4e:939b:b987:39aa:c46c/128", "mtu": 1280, "private-key": "OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=", "public-key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", "reserved": [0, 0, 0], "udp": true}
+  - {"name": "🇨🇳CN-104.28.240.136-7559", "server": "8.6.112.51", "port": 7559, "type": "wireguard", "allowed-ips": ["0.0.0.0/0"], "ip": "172.16.0.2/32", "ipv6": "2606:4700:110:8af2:447b:a9b9:b420:ebff/128", "mtu": 1420, "private-key": "eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=", "public-key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", "udp": true}
+  - {"name": "🇨🇳CN-104.28.252.208-1180", "server": "8.6.112.35", "port": 1180, "type": "wireguard", "ip": "172.16.0.2/32", "ipv6": "2606:4700:110:8af2:447b:a9b9:b420:ebff/128", "mtu": 1420, "private-key": "eGpcqvonUvA7/m1lcaERbf2opGESbp375ieSliLc3WU=", "public-key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=", "udp": true}
+  - {"name": "🇨🇿CZ-80.211.213.46-3129", "server": "80.211.213.46", "port": 3129, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇩🇪DE-130.17.13.234-8443", "server": "130.17.13.234", "port": 8443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇩🇪DE-167.172.172.190-443", "server": "167.172.172.190", "port": 443, "type": "http", "password": "e4b72b531a2d10900519", "skip-cert-verify": true, "sni": "a7acacbe.acsnet.co", "tls": true, "username": "testuser1", "udp": true}
+  - {"name": "🇩🇪DE-188.214.107.108-9443", "server": "188.214.107.108", "port": 9443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇩🇪DE-31.77.174.111-443", "server": "31.77.174.111", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇩🇪DE-63.180.250.201-443", "server": "63.180.250.201", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇩🇪DE-79.76.126.155-49666", "server": "79.76.126.155", "port": 49666, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇩🇪DE-87.106.223.158-443", "server": "87.106.223.158", "port": 443, "type": "http", "password": "None", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇫🇷FR-13.38.71.142-443", "server": "13.38.71.142", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇫🇷FR-13.39.162.99-443", "server": "13.39.162.99", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇫🇷FR-20.19.38.176-443", "server": "20.19.38.176", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇫🇷FR-51.15.185.53-443", "server": "51.15.185.53", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇫🇷FR-80.124.109.22-8090", "server": "80.124.109.22", "port": 8090, "type": "http", "password": "None", "skip-cert-verify": true, "tls": true, "username": "None", "udp": true}
+  - {"name": "🇫🇷FR-80.15.99.54-8090", "server": "80.15.99.54", "port": 8090, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇬🇧GB-104.28.163.246-2096", "server": "vps.cheng2001.top", "port": 2096, "type": "vless", "client-fingerprint": "chrome", "network": "ws", "packet-encoding": "xudp", "servername": "376387669.dpdns.org", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c", "ws-opts": {"headers": {"Host": "376387669.dpdns.org"}, "path": "/china/setting"}}
+  - {"name": "🇬🇧GB-206.189.118.214-443", "server": "206.189.118.214", "port": 443, "type": "http", "password": "e4b72b531a2d10900519", "sni": "cebd76d6.acsnet.co", "tls": true, "username": "testuser1", "udp": true}
+  - {"name": "🇬🇧GB-47.106.75.125-9090", "server": "47.106.75.125", "port": 9090, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇬🇶GQ-102.164.252.150-8080", "server": "102.164.252.150", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇭🇰HK-103.151.172.93-7890", "server": "www.nimo.sc.cn", "port": 7890, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇭🇰HK-104.28.156.230-2087", "server": "cf.877774.xyz", "port": 2087, "type": "vless", "client-fingerprint": "chrome", "network": "ws", "packet-encoding": "xudp", "servername": "376387669.dpdns.org", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c", "ws-opts": {"headers": {"Host": "376387669.dpdns.org"}, "path": "/watch"}}
+  - {"name": "🇭🇰HK-104.28.163.84-2053", "server": "bbs.alipansou.com", "port": 2053, "type": "vless", "client-fingerprint": "chrome", "network": "ws", "packet-encoding": "xudp", "servername": "376387669.dpdns.org", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c", "ws-opts": {"headers": {"Host": "376387669.dpdns.org"}, "path": "/sort/cart/dh"}}
+  - {"name": "🇭🇰HK-104.28.166.47-2087", "server": "cdn.ctn32.us.kg", "port": 2087, "type": "vless", "client-fingerprint": "chrome", "network": "ws", "packet-encoding": "xudp", "servername": "376387669.dpdns.org", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c", "ws-opts": {"headers": {"Host": "376387669.dpdns.org"}, "path": "/temp/order/events"}}
+  - {"name": "🇭🇰HK-104.28.166.49-2083", "server": "cdn.667891.xyz", "port": 2083, "type": "vless", "client-fingerprint": "chrome", "network": "ws", "packet-encoding": "xudp", "servername": "1007365815.ccwu.cc", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "b82777cd-13e8-456c-8e0e-5dd2bb5d3d5c", "ws-opts": {"headers": {"Host": "1007365815.ccwu.cc"}, "path": "/photos/tv/proxyip=172.236.140.241,206.189.151.133,172.105.121.230,18.140.62.169,185.194.54.137,77.93.90.231,18.140.50.92,54.169.214.154"}}
+  - {"name": "🇭🇰HK-119.236.201.152-443", "server": "ibsdsf.df6h451rh.xin", "port": 443, "type": "anytls", "client-fingerprint": "chrome", "password": "2902c46c8493", "servername": "docs.microsoft.com", "skip-cert-verify": true, "sni": "docs.microsoft.com", "tls": true, "udp": true}
+  - {"name": "🇭🇰HK-134.122.129.254-8443", "server": "134.122.129.254", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇭🇰HK-154.3.39.111-9700", "server": "154.3.39.111", "port": 9700, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇭🇰HK-156.240.1.131-443", "server": "156.240.1.131", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇭🇰HK-219.76.133.183-9212", "server": "nas.linshuxu.top", "port": 9212, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇭🇰HK-43.161.205.36-80", "server": "43.161.205.36", "port": 80, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇭🇰HK-8.210.41.200-10088", "server": "8.210.41.200", "port": 10088, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇭🇰HK-83.229.127.126-7890", "server": "pujingyuce.com", "port": 7890, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.101.216.66-8080", "server": "103.101.216.66", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.120.76.34-8085", "server": "103.120.76.34", "port": 8085, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.124.136.251-8080", "server": "103.124.136.251", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.133.24.5-8080", "server": "103.133.24.5", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.134.245.127-8090", "server": "103.134.245.127", "port": 8090, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.153.134.27-80", "server": "103.153.134.27", "port": 80, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.157.78.63-8080", "server": "103.157.78.63", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.158.210.80-8082", "server": "103.158.210.80", "port": 8082, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.166.33.56-8080", "server": "103.166.33.56", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.170.97.210-7777", "server": "103.170.97.210", "port": 7777, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.36.11.21-8080", "server": "103.36.11.21", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.61.116.2-4848", "server": "103.61.116.2", "port": 4848, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.76.107.13-8080", "server": "103.76.107.13", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.82.246.27-6080", "server": "103.82.246.27", "port": 6080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-103.86.117.27-8080", "server": "103.86.117.27", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-115.69.216.70-3888", "server": "115.69.216.70", "port": 3888, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-157.15.62.74-8080", "server": "157.15.62.74", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-160.19.146.82-2022", "server": "160.19.146.82", "port": 2022, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-160.19.19.127-8080", "server": "160.19.19.127", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-160.22.45.114-8080", "server": "160.22.45.114", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-160.22.45.22-8097", "server": "160.22.45.22", "port": 8097, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-163.61.55.117-8081", "server": "163.61.55.117", "port": 8081, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-165.101.43.181-8080", "server": "165.101.43.181", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-165.99.30.34-7777", "server": "165.99.30.34", "port": 7777, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-203.175.103.169-8080", "server": "203.175.103.169", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇩ID-59.153.82.236-8080", "server": "59.153.82.236", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇳IN-139.59.87.113-443", "server": "139.59.87.113", "port": 443, "type": "http", "password": "e4b72b531a2d10900519", "sni": "8b3b5771.acsnet.co", "tls": true, "username": "testuser1", "udp": true}
+  - {"name": "🇮🇶IQ-130.255.95.177-4080", "server": "130.255.95.177", "port": 4080, "type": "socks5", "client-fingerprint": "chrome", "skip-cert-verify": true, "udp": true}
+  - {"name": "🇮🇹IT-78.134.20.48-8080", "server": "78.134.20.48", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇮🇹IT-80.174.118.68-19999", "server": "202.50.253.72", "port": 19999, "type": "ss", "cipher": "aes-256-gcm", "delay": 735, "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=", "udp": true}
+  - {"name": "🇯🇵JP-153.122.195.25-443", "server": "jpgmo101-cdn-route.couldflare-cdn.com", "port": 443, "type": "http", "password": "exaxgqkKkd0TAMrCxeonWg==", "skip-cert-verify": false, "sni": "jpgmo101-cdn-route.couldflare-cdn.com", "tls": true, "username": "mrwdfNTD8M79LCukCieldrqZWqs="}
+  - {"name": "🇯🇵JP-158.101.152.7-7890", "server": "158.101.152.7", "port": 7890, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇯🇵JP-35.78.47.215-443", "server": "35.78.47.215", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇯🇵JP-8.216.54.87-443", "server": "8.216.54.87", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇯🇵JP-8.216.57.38-443", "server": "8.216.57.38", "port": 443, "type": "http", "skip-cert-verify": true, "sni": "8.216.57.38", "tls": true, "udp": true}
+  - {"name": "🇰🇪KE-102.203.101.155-8080", "server": "102.203.101.155", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇰🇭KH-103.216.48.124-8080", "server": "103.216.48.124", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇰🇭KH-175.100.103.170-1256", "server": "175.100.103.170", "port": 1256, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇰🇷KR-110.10.134.106-443", "server": "110.10.134.106", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇲🇽MX-201.139.180.38-999", "server": "201.139.180.38", "port": 999, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇲🇽MX-38.210.179.65-999", "server": "38.210.179.65", "port": 999, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇳🇱NL-185.246.153.28-443", "server": "185.246.153.28", "port": 443, "type": "http", "skip-cert-verify": true, "sni": "4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com", "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-194.87.243.34-8443", "server": "194.87.243.34", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-31.77.157.210-443", "server": "31.77.157.210", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-37.16.74.237-8443", "server": "37.16.74.237", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-46.229.243.211-443", "server": "46.229.243.211", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-51.15.24.45-443", "server": "51.15.24.45", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-52.142.253.29-443", "server": "52.142.253.29", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇳🇱NL-88.210.11.158-9443", "server": "88.210.11.158", "port": 9443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇵🇭PH-103.25.220.26-8082", "server": "103.25.220.26", "port": 8082, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇵🇭PH-112.207.166.195-8082", "server": "112.207.166.195", "port": 8082, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇵🇭PH-122.3.77.180-8082", "server": "122.3.77.180", "port": 8082, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇵🇭PH-122.54.141.104-5050", "server": "122.54.141.104", "port": 5050, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇵🇭PH-124.106.223.156-9999", "server": "124.106.223.156", "port": 9999, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇵🇭PH-180.191.121.186-8181", "server": "180.191.121.186", "port": 8181, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇵🇱PL-31.186.85.171-7890", "server": "31.186.85.171", "port": 7890, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇵🇱PL-77.90.188.177-443", "server": "77.90.188.177", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.10-9002", "server": "193.176.84.10", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.11-9002", "server": "193.176.84.11", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.12-9002", "server": "193.176.84.12", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.13-9002", "server": "193.176.84.13", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.14-9002", "server": "193.176.84.14", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.29-9002", "server": "193.176.84.29", "port": 9002, "type": "http", "password": "None", "skip-cert-verify": true, "sub_tag": "P002-260618", "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.3-9002", "server": "193.176.84.3", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.4-9002", "server": "193.176.84.4", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.5-9002", "server": "193.176.84.5", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.6-9002", "server": "193.176.84.6", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.7-9002", "server": "193.176.84.7", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.8-9002", "server": "193.176.84.8", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-193.176.84.9-9002", "server": "193.176.84.9", "port": 9002, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇴RO-203.25.108.72-443", "server": "203.25.108.72", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇺RU-82.147.71.46-443", "server": "82.147.71.46", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇺RU-91.246.116.84-443", "server": "91.246.116.84", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇷🇺RU-95.80.120.246-1080", "server": "95.80.120.246", "port": 1080, "type": "socks5", "client-fingerprint": "chrome", "skip-cert-verify": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.137.225-443", "server": "154.26.137.225", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.156-443", "server": "154.26.138.156", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.157-443", "server": "154.26.138.157", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.166-443", "server": "154.26.138.166", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.186-443", "server": "154.26.138.186", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.216-443", "server": "154.26.138.216", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.229-443", "server": "154.26.138.229", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.233-443", "server": "154.26.138.233", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.236-443", "server": "154.26.138.236", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.239-443", "server": "154.26.138.239", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.240-443", "server": "154.26.138.240", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.241-443", "server": "154.26.138.241", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.244-443", "server": "154.26.138.244", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.246-443", "server": "154.26.138.246", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.248-443", "server": "154.26.138.248", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.249-443", "server": "154.26.138.249", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.253-443", "server": "154.26.138.253", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.138.78-443", "server": "154.26.138.78", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.139.14-443", "server": "154.26.139.14", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.139.23-443", "server": "154.26.139.23", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-154.26.139.7-443", "server": "154.26.139.7", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-18.143.90.166-443", "server": "18.143.90.166", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-185.250.38.135-443", "server": "185.250.38.135", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-194.233.73.140-443", "server": "194.233.73.140", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-43.160.239.37-443", "server": "43.160.239.37", "port": 443, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇸🇬SG-45.88.42.31-443", "server": "2a02:6ea0:d14a::1c7d:f5e3", "port": 443, "type": "vless", "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "network": "tcp", "packet-encoding": "xudp", "reality-opts": {"public-key": "41zwR6NDHGgkyrsQndfKVMrAtJX1Zw_ik9uD1gEb2zA"}, "servername": "consent.trustarc.com", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "515f8854-53e8-413a-c1cd-280ae9a2a2e5"}
+  - {"name": "🇸🇬SG-54.169.230.224-443", "server": "54.169.230.224", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇹🇭TH-180.180.218.250-8080", "server": "180.180.218.250", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇹🇭TH-43.251.205.146-8080", "server": "43.251.205.146", "port": 8080, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇹🇷TR-46.197.137.173-8080", "server": "46.197.137.173", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇹🇹TT-190.213.55.167-443", "server": "190.213.55.167", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇹🇼TW-111.252.189.147-443", "server": "a54ge.df6h451rh.xin", "port": 443, "type": "anytls", "client-fingerprint": "chrome", "password": "0324fbc29561", "servername": "docs.microsoft.com", "skip-cert-verify": true, "sni": "docs.microsoft.com", "tls": true, "udp": true}
+  - {"name": "🇹🇼TW-60.249.85.31-443", "server": "er8u54dh.df6h451rh.xin", "port": 443, "type": "anytls", "password": "2902c46c8493", "skip-cert-verify": true, "sni": "px.ads.linkedin.com", "udp": true}
+  - {"name": "🇺🇸US-104.168.132.240-3128", "server": "104.168.132.240", "port": 3128, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇺🇸US-104.251.122.87-18883", "server": "www.vip77.top", "port": 18883, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇺🇸US-104.36.250.48-443", "server": "104.36.250.48", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-107.91.88.249-8443", "server": "107.91.88.249", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-107.91.88.6-8443", "server": "107.91.88.6", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-107.91.88.78-8443", "server": "107.91.88.78", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-129.146.187.26-8443", "server": "129.146.187.26", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-138.199.35.196-9002", "server": "138.199.35.196", "port": 9002, "type": "http", "password": "", "skip-cert-verify": true, "tls": true, "username": "", "udp": true}
+  - {"name": "🇺🇸US-138.199.35.201-9002", "server": "138.199.35.201", "port": 9002, "type": "http", "password": "null", "skip-cert-verify": true, "sni": "138.199.35.201", "tls": true, "username": "null", "udp": true}
+  - {"name": "🇺🇸US-138.199.35.206-9002", "server": "138.199.35.206", "port": 9002, "type": "http", "sin": "https://t.me/WangCai2🇨🇳", "skip-cert-verify": true, "sub_tag": "noCache", "tls": true, "udp": true}
+  - {"name": "🇺🇸US-138.199.35.211-9002", "server": "138.199.35.211", "port": 9002, "type": "http", "skip-cert-verify": true, "sub_tag": "noCache", "tls": true, "udp": true}
+  - {"name": "🇺🇸US-138.199.35.216-9002", "server": "138.199.35.216", "port": 9002, "type": "http", "delay": 1475, "password": "null", "skip-cert-verify": true, "tls": true, "username": "null", "udp": true}
+  - {"name": "🇺🇸US-138.68.11.121-7890", "server": "nas.zizzm.cn", "port": 7890, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇺🇸US-154.18.255.118-1111", "server": "154.18.255.118", "port": 1111, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇺🇸US-162.191.139.40-8443", "server": "162.191.139.40", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-162.191.226.246-9443", "server": "162.191.226.246", "port": 9443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-162.191.87.112-8443", "server": "162.191.87.112", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-162.251.237.199-443", "server": "162.251.237.199", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-166.141.204.129-9443", "server": "166.141.204.129", "port": 9443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-166.157.172.235-8443", "server": "166.157.172.235", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-172.184.160.15-8443", "server": "172.184.160.15", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-179.253.247.191-8443", "server": "179.253.247.191", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-192.236.244.199-8443", "server": "192.236.244.199", "port": 8443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-199.193.126.146-5003", "server": "qwskyz.synology.me", "port": 5003, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇺🇸US-20.42.108.114-443", "server": "20.42.108.114", "port": 443, "type": "http", "skip-cert-verify": true, "sub_tag": "R002-260618", "tls": true, "udp": true}
+  - {"name": "🇺🇸US-206.135.78.58-999", "server": "206.135.78.58", "port": 999, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇺🇸US-207.5.46.74-443", "server": "207.5.46.74", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-23.236.66.34-9000", "server": "23.236.66.34", "port": 9000, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-23.236.67.165-9000", "server": "23.236.67.165", "port": 9000, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-38.247.141.135-443", "server": "38.247.141.135", "port": 443, "type": "http", "delay": 1802, "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-38.60.206.180-443", "server": "38.76.180.144", "port": 443, "type": "vless", "client-fingerprint": "chrome", "network": "ws", "packet-encoding": "xudp", "servername": "www.microsoft.com", "skip-cert-verify": true, "tls": true, "udp": true, "uuid": "3e3396ce-d6ec-42ee-b854-1dca9fcb2749", "ws-opts": {"headers": {"Host": "www.microsoft.com"}, "path": "/d4f1a9b2-ws"}}
+  - {"name": "🇺🇸US-45.33.55.200-443", "server": "45.33.55.200", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-47.90.206.169-7615", "server": "47.90.206.169", "port": 7615, "type": "http", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-54.190.171.30-443", "server": "54.190.171.30", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-66.135.172.202-443", "server": "66.135.172.202", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-67.210.146.50-11080", "server": "67.210.146.50", "port": 11080, "type": "socks5", "client-fingerprint": "chrome", "skip-cert-verify": true, "udp": true}
+  - {"name": "🇺🇸US-72.28.165.185-8090", "server": "72.28.165.185", "port": 8090, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇸US-74.101.245.13-443", "server": "74.101.245.13", "port": 443, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": true, "udp": true}
+  - {"name": "🇺🇿UZ-31.135.214.17-8026", "server": "31.135.214.17", "port": 8026, "type": "http", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇻🇪VE-38.183.212.8-999", "server": "38.183.212.8", "port": 999, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇻🇳VN-113.163.189.162-8080", "server": "113.163.189.162", "port": 8080, "type": "http", "client-fingerprint": "chrome", "skip-cert-verify": true, "tls": false, "udp": true}
+  - {"name": "🇻🇳VN-115.74.200.4-1080", "server": "115.74.200.4", "port": 1080, "type": "socks5", "skip-cert-verify": true, "udp": true}
